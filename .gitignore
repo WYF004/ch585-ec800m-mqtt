@@ -1,0 +1,8 @@
+build/
+*.o
+*.a
+*.elf
+*.map
+*.log
+.idea/
+.vscode/
